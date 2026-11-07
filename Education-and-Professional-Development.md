@@ -46,7 +46,11 @@ His educational activities have included practical lessons on AI tools, prompt e
 
 Related
 
-- "Clinton Destiny" (Clinton-Destiny)
-- "Artificial Intelligence and Technology" (Artificial-Intelligence-and-Technology)
-- "Creative Entrepreneurship" (Creative-Entrepreneurship)
-- "Music" (Music)
+- [[Clinton Destiny]]
+- [[Music]]
+- [[Creative Entrepreneurship]]
+- [[Artificial Intelligence and Technology]]
+- [[Education and Professional Development]]
+- [[Awards and Recognition]]
+- [[Selected Works and Projects]]
+- [[Official Social Media and Online Profiles]]

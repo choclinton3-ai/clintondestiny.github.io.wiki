@@ -53,4 +53,4 @@ Related
 - [[Education and Professional Development]]
 - [[Awards and Recognition]]
 - [[Selected Works and Projects]]
-- [Official Social Media and Online Profiles]
+- [[Official Social Media and Online Profiles]]

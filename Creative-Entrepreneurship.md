@@ -64,7 +64,11 @@ He has developed digital and creative concepts that support artists, young peopl
 
 Related
 
-- "Clinton Destiny" (Clinton-Destiny)
-- "Music" (Music)
-- "Cultural and Community Work" (Cultural-and-Community-Work)
-- "Artificial Intelligence and Technology" (Artificial-Intelligence-and-Technology)
+- [[Clinton Destiny]]
+- [[Music]]
+- [[Creative Entrepreneurship]]
+- [[Artificial Intelligence and Technology]]
+- [[Education and Professional Development]]
+- [[Awards and Recognition]]
+- [[Selected Works and Projects]]
+- [[Official Social Media and Online Profiles]]

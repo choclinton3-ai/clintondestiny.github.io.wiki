@@ -38,6 +38,11 @@ Additional awards, nominations, certificates, festival recognitions, and other d
 
 Related
 
-- "Clinton Destiny" (Clinton-Destiny)
-- "Music" (Music)
-- "Cultural and Community Work" (Cultural-and-Community-Work)
+- [[Clinton Destiny]]
+- [[Music]]
+- [[Creative Entrepreneurship]]
+- [[Artificial Intelligence and Technology]]
+- [[Education and Professional Development]]
+- [[Awards and Recognition]]
+- [[Selected Works and Projects]]
+- [[Official Social Media and Online Profiles]]

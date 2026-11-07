@@ -59,6 +59,11 @@ His interests focus on how accessible technology can support creativity, educati
 
 Related
 
-- "Clinton Destiny" (Clinton-Destiny)
-- "Creative Entrepreneurship" (Creative-Entrepreneurship)
-- "Education and Professional Development" (Education-and-Professional-Development)
+- [[Clinton Destiny]]
+- [[Music]]
+- [[Creative Entrepreneurship]]
+- [[Artificial Intelligence and Technology]]
+- [[Education and Professional Development]]
+- [[Awards and Recognition]]
+- [[Selected Works and Projects]]
+- [[Official Social Media and Online Profiles]]

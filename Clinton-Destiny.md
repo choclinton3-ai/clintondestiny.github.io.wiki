@@ -116,16 +116,16 @@ For the complete list of public profiles and music platforms, see:
 
 "Official Social Media and Online Profiles" (Official-Social-Media-and-Online-Profiles)
 
-Related Pages
+Related
 
-- "Music" (Music)
-- "Cultural and Community Work" (Cultural-and-Community-Work)
-- "Creative Entrepreneurship" (Creative-Entrepreneurship)
-- "Artificial Intelligence and Technology" (Artificial-Intelligence-and-Technology)
-- "Education and Professional Development" (Education-and-Professional-Development)
-- "Awards and Recognition" (Awards-and-Recognition)
-- "Selected Works and Projects" (Selected-Works-and-Projects)
-- "Official Social Media and Online Profiles" (Official-Social-Media-and-Online-Profiles)
+- [[Clinton Destiny]]
+- [[Music]]
+- [[Creative Entrepreneurship]]
+- [[Artificial Intelligence and Technology]]
+- [[Education and Professional Development]]
+- [[Awards and Recognition]]
+- [[Selected Works and Projects]]
+- [[Official Social Media and Online Profiles]]
 
 Public Reference
 

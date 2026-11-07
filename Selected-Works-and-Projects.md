@@ -75,9 +75,11 @@ These projects form part of his wider work as a musician and creative entreprene
 
 Related
 
-- "Clinton Destiny" (Clinton-Destiny)
-- "Music" (Music)
-- "Cultural and Community Work" (Cultural-and-Community-Work)
-- "Creative Entrepreneurship" (Creative-Entrepreneurship)
-- "Artificial Intelligence and Technology" (Artificial-Intelligence-and-Technology)
-- "Awards and Recognition" (Awards-and-Recognition)
+- [[Clinton Destiny]]
+- [[Music]]
+- [[Creative Entrepreneurship]]
+- [[Artificial Intelligence and Technology]]
+- [[Education and Professional Development]]
+- [[Awards and Recognition]]
+- [[Selected Works and Projects]]
+- [[Official Social Media and Online Profiles]]
